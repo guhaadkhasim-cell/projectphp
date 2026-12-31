@@ -1,0 +1,6 @@
+_hashes.txt
+uploads/profiles/*
+!uploads/profiles/default.svg
+!uploads/profiles/.htaccess
+uploads/posts/*
+!uploads/posts/.htaccess
